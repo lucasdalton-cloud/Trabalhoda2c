@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Linguagens de Programação</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="cabecalho">
+   <h1>Principais Linguagens de Programação</h1>
+   <p>Conheça as linguagens mais usadas no desenvolvimento de software.</p>
+   <button id="themeToggle">Alternar Tema</button>
+ </div>
+
+
+ <div class="linguagem">
+   <h2>JavaScript</h2>
+   <img src="javascript-logo-javascript-icon-transparent-free-png.webp" alt="Logo Java">
+   <p><b>Origem:</b> Criada em 1995 por Brendan Eich.</p>
+   <p><b>Uso:</b> Desenvolvimento web e páginas interativas.</p>
+   <p><b>Exemplo:</b> console.log("Olá, Mundo!");</p>
+ </div>
+
+
+ <div class="linguagem">
+   <h2>Python</h2>
+   <img src="MmY2NTNiNzQtMjIwYy00MjAyLWEyNzQtZWRmNjg4YzVjODhl_duoccivosu7mybnh2tejuzplkppqmvadhwb7vdctki-kl8j0g6bgaows2-0gmdsa8cthxkip4icnhvi27fmlpibuptrd6v7ukj4vhda3sewjs-vbollou6tdwpjkmoclislvgop-qqv8q2ozog.png" alt="Logo Python">
+   <p><b>Origem:</b> Criada por Guido van Rossum em 1991.</p>
+   <p><b>Uso:</b> Inteligência artificial, ciência de dados e automação.</p>
+   <p><b>Exemplo:</b> print("Olá, Mundo!")</p>
+ </div>
+
+
+ <div class="linguagem">
+   <h2>C#</h2>
+   <img src="csharp.webp" alt="Logo C#">
+   <p><b>Origem:</b> Desenvolvida pela Microsoft em 2000.</p>
+   <p><b>Uso:</b> Criação de jogos (Unity) e aplicativos Windows.</p>
+   <p><b>Exemplo:</b> Console.WriteLine("Olá, Mundo!");</p>
+ </div>
+
+
+ <div class="linguagem">
+   <h2>Java</h2>
+   <img src="Java_programming_language_logo.svg.png" alt="Logo Java">
+   <p><b>Origem:</b> Criada pela Sun Microsystems em 1995.</p>
+   <p><b>Uso:</b> Aplicações Android e sistemas empresariais.</p>
+   <p><b>Exemplo:</b> System.out.println("Olá, Mundo!");</p>
+ </div>
+
+
+ <div class="linguagem">
+   <h2>C++</h2>
+   <img src="C++-Logo.wine.png" alt="Logo C++">
+   <p><b>Origem:</b> Criada por Bjarne Stroustrup em 1985.</p>
+   <p><b>Uso:</b> Jogos, softwares rápidos e sistemas embarcados.</p>
+   <p><b>Exemplo:</b> cout << "Olá, Mundo!";</p>
+ </div>
+
+
+ <div class="linguagem">
+   <h2>Assembly</h2>
+   <img src="25a85d9e5057430d82273a3c75e73014.jpg" alt="Logo Assembly">
+   <p><b>Origem:</b> Década de 1950.</p>
+   <p><b>Uso:</b> Programação de baixo nível e controle de hardware.</p>
+   <p><b>Exemplo:</b> mov eax, 4 — mov ebx, 1 — int 0x80</p>
+ </div>
+
+
+ <div class="rodape">
+   <p>Feito por Lucas Patrick</p>
+ </div>
+
+
+ <script>
+   var botaoTema = document.getElementById("themeToggle");
+
+
+   botaoTema.onclick = function() {
+     var corpo = document.body;
+
+
+     if (corpo.style.backgroundColor == "black") {
+       corpo.style.backgroundColor = "white";
+       corpo.style.color = "black";
+       botaoTema.textContent = "Alternar Tema";
+     } else {
+       corpo.style.backgroundColor = "black";
+       corpo.style.color = "white";
+       botaoTema.textContent = "Tema Claro";
+     }
+   }
+ </script>
+</body>
+</html>
